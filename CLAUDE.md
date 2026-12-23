@@ -44,5 +44,5 @@ trained weights, is **untracked raw material**, and must be retrained locally
   (`docs/EVALUATING_POLICIES.md`).
 - `ruff check .`, `ruff format --check .` and `pytest -m "not slow" -q`
   before every commit; the full suite before touching anything under `runs/`.
-- After changes that alter behavior, architecture, or conventions, sync the wiki
-  per `wiki/SCHEMA.md`.
+- Update the wiki only when the owner asks, per `wiki/SCHEMA.md`. Otherwise mention
+  in one line that a change looks wiki-worthy.
